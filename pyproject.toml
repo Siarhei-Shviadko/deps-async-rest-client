@@ -2,7 +2,7 @@
 name = "async-rest-client"
 version = "0.2.0"
 description = "Async REST API client"
-authors = ["Raman"]
+authors = ["Raman Salauyou <raman_salauyou@epam.com>"]
 
 [tool.poetry.dependencies]
 python = ">=3.9,<4.0"
